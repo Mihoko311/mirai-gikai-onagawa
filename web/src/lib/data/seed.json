@@ -7,7 +7,7 @@
       "starts_on": "2026-06-12",
       "ends_on": "2026-06-16",
       "status": "held",
-      "summary": "議案13件を掲載しています。すべて原案可決です。一般質問は8人・16件で、答弁要旨は議会だよりNo.185（2026年7月発行）に掲載されています。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会に付託され、9月定例会で不採択となりました。報告6件があったと議会だよりにありますが、件名は公式の審議結果に掲載が確認できません。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "summary": "議案13件と報告6件を掲載しています。議案はすべて原案可決、報告第2〜4号は承認、報告第5〜7号は報告のみで議決なしです。一般質問は8人・16件で、答弁要旨は議会だよりNo.185（2026年7月発行）に掲載されています。選択的夫婦別姓制度の法制化を求める意見書の提出に関する請願書（請願第1号）は請願審査特別委員会に付託され、9月定例会で不採択となりました。会議録は公開されています。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
       "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "sort_order": 1
     },
@@ -29,7 +29,7 @@
       "starts_on": "2026-09-03",
       "ends_on": "2026-09-10",
       "status": "held",
-      "summary": "議案・認定・諮問24件と請願1件の計25件を掲載しています。一般質問は5人・9件で、答弁要旨は議会だよりNo.186（2026年10月発行）に掲載されています。令和7年度一般会計決算の認定は起立採決で賛成8人・反対2人でした。選択的夫婦別姓制度の法制化を求める請願は起立少数により不採択でした。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "summary": "議案・認定・諮問24件と請願1件の計25件を掲載しています。一般質問は5人・9件で、答弁要旨は議会だよりNo.186（2026年10月発行）に掲載されています。令和7年度一般会計決算の認定は起立採決で賛成8人・反対2人でした。選択的夫婦別姓制度の法制化を求める意見書の提出に関する請願書（請願第1号）は起立少数により不採択でした。会議録は公開されています。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
       "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "sort_order": 3
     },
@@ -51,7 +51,7 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "開催予定です。具体的な日程・回次は2026年12月19日時点で公式サイトに記載が確認できないため、資料は入れていません。",
+      "summary": "開催予定です。具体的な日程・回次は2026年12月26日時点で公式サイトに記載が確認できないため、資料は入れていません。",
       "source_url": "https://gikai-town-onagawa.jp/gikai_nittei.html",
       "sort_order": 5
     }
@@ -64,7 +64,7 @@
       "kind": "議案",
       "title": "あらたに生じた土地の確認について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
@@ -75,7 +75,7 @@
       "kind": "議案",
       "title": "字の区域の変更について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
@@ -86,7 +86,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
@@ -97,7 +97,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
@@ -108,7 +108,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
@@ -119,7 +119,7 @@
       "kind": "議案",
       "title": "児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
@@ -130,7 +130,7 @@
       "kind": "議案",
       "title": "令和8年度女川町一般会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
@@ -141,7 +141,7 @@
       "kind": "議案",
       "title": "令和8年度女川町地方卸売市場特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
@@ -152,7 +152,7 @@
       "kind": "議案",
       "title": "令和8年度女川町国民健康保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
@@ -163,7 +163,7 @@
       "kind": "議案",
       "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
@@ -174,7 +174,7 @@
       "kind": "議案",
       "title": "令和8年度女川町介護保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
@@ -185,7 +185,7 @@
       "kind": "議案",
       "title": "令和8年度女川町上水道事業会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
@@ -196,7 +196,7 @@
       "kind": "議案",
       "title": "令和8年度女川町下水道事業会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
@@ -207,7 +207,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき契約の締結について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0804.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
@@ -218,7 +218,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
@@ -229,7 +229,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
@@ -240,7 +240,7 @@
       "kind": "議案",
       "title": "女川町立認定こども園設置に関する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
@@ -251,7 +251,7 @@
       "kind": "議案",
       "title": "女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
@@ -262,7 +262,7 @@
       "kind": "議案",
       "title": "定住自立圏形成協定の一部を変更する協定の締結について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
@@ -273,7 +273,7 @@
       "kind": "議案",
       "title": "令和8年度女川町一般会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
@@ -284,7 +284,7 @@
       "kind": "議案",
       "title": "令和8年度女川町地方卸売市場特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
@@ -295,7 +295,7 @@
       "kind": "議案",
       "title": "令和8年度女川町国民健康保険特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
@@ -306,7 +306,7 @@
       "kind": "議案",
       "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
@@ -317,7 +317,7 @@
       "kind": "議案",
       "title": "令和8年度女川町介護保険特別会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
@@ -328,7 +328,7 @@
       "kind": "議案",
       "title": "令和8年度女川町上水道事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
@@ -339,7 +339,7 @@
       "kind": "議案",
       "title": "令和8年度女川町下水道事業会計補正予算（第2号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
@@ -350,7 +350,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
@@ -361,7 +361,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき財産の取得について",
       "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
@@ -372,7 +372,7 @@
       "kind": "議案",
       "title": "議会の議決に付すべき契約の締結について",
       "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
@@ -383,7 +383,7 @@
       "kind": "議案",
       "title": "女川町民バス条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
@@ -394,7 +394,7 @@
       "kind": "議案",
       "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
@@ -405,7 +405,7 @@
       "kind": "議案",
       "title": "女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
@@ -416,7 +416,7 @@
       "kind": "議案",
       "title": "女川町職員の給与に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
@@ -427,7 +427,7 @@
       "kind": "議案",
       "title": "女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
@@ -438,7 +438,7 @@
       "kind": "議案",
       "title": "女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
@@ -449,7 +449,7 @@
       "kind": "議案",
       "title": "女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
@@ -460,7 +460,7 @@
       "kind": "議案",
       "title": "女川町景観条例の一部を改正する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
@@ -471,7 +471,7 @@
       "kind": "議案",
       "title": "女川町と石巻市における視聴覚センターに関する事務の委託の廃止について",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
@@ -482,7 +482,7 @@
       "kind": "議案",
       "title": "公の施設に係る指定管理者の指定について",
       "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
@@ -493,7 +493,7 @@
       "kind": "議案",
       "title": "令和8年度女川町一般会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
@@ -504,7 +504,7 @@
       "kind": "議案",
       "title": "令和8年度女川町地方卸売市場特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
@@ -515,7 +515,7 @@
       "kind": "議案",
       "title": "令和8年度女川町国民健康保険特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
@@ -526,7 +526,7 @@
       "kind": "議案",
       "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
@@ -537,7 +537,7 @@
       "kind": "議案",
       "title": "令和8年度女川町介護保険特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 18
     },
@@ -548,7 +548,7 @@
       "kind": "議案",
       "title": "令和8年度女川町上水道事業会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 19
     },
@@ -559,7 +559,7 @@
       "kind": "議案",
       "title": "令和8年度女川町下水道事業会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 20
     },
@@ -698,9 +698,9 @@
     {
       "id": "r8-05-seigan-fufu-bessei",
       "session_id": "r8-05",
-      "number_label": "請願（番号は公式資料で未公表）",
+      "number_label": "請願第1号",
       "kind": "請願",
-      "title": "選択的夫婦別姓制度の法制化を求める請願",
+      "title": "選択的夫婦別姓制度の法制化を求める意見書の提出に関する請願書",
       "result": "不採択",
       "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf",
       "source_is_pdf": true,
@@ -716,6 +716,72 @@
       "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "source_is_pdf": false,
       "sort_order": 21
+    },
+    {
+      "id": "r8-03-houkoku-2",
+      "session_id": "r8-03",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（女川町税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-03-houkoku-3",
+      "session_id": "r8-03",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（女川町子ども・子育て支援法に基づく放課後児童健全育成事業の設備及び運営に関する基準を定める条例及び女川町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-03-houkoku-4",
+      "session_id": "r8-03",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（女川町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-03-houkoku-5",
+      "session_id": "r8-03",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "繰越明許費繰越しの報告について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-03-houkoku-6",
+      "session_id": "r8-03",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "事故繰越しの報告について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-03-houkoku-7",
+      "session_id": "r8-03",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "予算の繰越しの報告について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source_is_pdf": false,
+      "sort_order": 19
     }
   ],
   "bill_contents": [
@@ -724,322 +790,322 @@
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-50",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-51",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-52",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-53",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-54",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-55",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-56",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-57",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-58",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-59",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-60",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-03-gian-61",
       "level": "normal",
       "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
       "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html"
     },
     {
       "bill_id": "r8-04-gian-62",
       "level": "normal",
       "summary": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。",
       "body": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0804.html"
     },
     {
       "bill_id": "r8-05-gian-63",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-64",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-65",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-66",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-67",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-68",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-69",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-70",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-71",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-72",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-73",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-05-gian-74",
       "level": "normal",
       "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
       "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
       "bill_id": "r8-06-gian-78",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-79",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-80",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-81",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-82",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-83",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-84",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-85",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-86",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-87",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-88",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-89",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-90",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-91",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-92",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-93",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-94",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-95",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-96",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-06-gian-97",
       "level": "normal",
       "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     },
     {
       "bill_id": "r8-05-nintei-1",
@@ -1138,6 +1204,188 @@
       "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。",
       "body": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
       "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
+    },
+    {
+      "bill_id": "r8-03-gian-49",
+      "level": "detailed",
+      "summary": "あらたに生じた土地を確認する議案で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。公式の審議結果に載るのは件名・提出日・決定日・結果で、土地の場所や面積は審議結果ページと議会だよりNo.185の要旨では確認できません。そのため、ここでは推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-50",
+      "level": "detailed",
+      "summary": "字の区域を変更する議案で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。対象となる字の具体的な区域は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-51",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき財産の取得で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。議会だよりNo.185では、6月の財産取得として女川町地域医療センターのCT装置一式、女川小・中学校の学習用タブレット端末等、女川町消防団の小型動力ポンプ積載車などが取得対象として紹介されています。どの議案番号がどの品目かは、審議結果ページの件名だけでは区別できないため、ここでは番号と品目を結び付けて断定しません。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-52",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき財産の取得で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。議会だよりNo.185では、6月の財産取得として女川町地域医療センターのCT装置一式、女川小・中学校の学習用タブレット端末等、女川町消防団の小型動力ポンプ積載車などが取得対象として紹介されています。どの議案番号がどの品目かは、審議結果ページの件名だけでは区別できないため、ここでは番号と品目を結び付けて断定しません。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-53",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき財産の取得で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。議会だよりNo.185では、6月の財産取得として女川町地域医療センターのCT装置一式、女川小・中学校の学習用タブレット端末等、女川町消防団の小型動力ポンプ積載車などが取得対象として紹介されています。どの議案番号がどの品目かは、審議結果ページの件名だけでは区別できないため、ここでは番号と品目を結び付けて断定しません。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-54",
+      "level": "detailed",
+      "summary": "児童福祉法等の改正に伴い関係条例を整理する条例で、6月15日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月15日に原案可決と決定しました。国の法律改正の施行に合わせて町の関係条例を整理するための条例制定です。個々の条例の改正内容は公式の審議結果ページと議会だよりNo.185の要旨では確認できないため、推測で補いません。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-55",
+      "level": "detailed",
+      "summary": "令和8年度一般会計補正予算（第1号）で、6月16日に原案可決されました。議会だよりではグランドピアノ購入や地域おこし協力隊などをめぐる質疑が紹介されています。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。議会だよりNo.185の補正予算の質疑では、まちなか交流館に設置するグランドピアノについて、既に2台設置されている中で新たに購入する理由や、平成28年に寄贈されたピアノの今後の活用先が問われ、町は寄付者の指定寄付で購入すること、既存のピアノは活用先を探しながら収める考えなどを答えています。使用済核燃料税については、搬出されるまで課税される財源であり、町道・林道の維持費などに活用すると説明されています。地域おこし協力隊については制度活用を継続する考えが示され、有害鳥獣減容化施設については設計・建設のスケジュールが問われました。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-56",
+      "level": "detailed",
+      "summary": "令和8年度地方卸売市場特別会計補正予算（第1号）で、6月16日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。補正の具体的な金額や内容は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-57",
+      "level": "detailed",
+      "summary": "令和8年度国民健康保険特別会計補正予算（第1号）で、6月16日に原案可決されました。議会だよりでは子ども・子育て支援金制度の創設に伴う国民健康保険税の改正が紹介されています。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。議会だよりNo.185では、子ども・子育て支援法の改正により子ども・子育て支援金制度が創設され、国民健康保険税に子育て支援金分が新たに加わることが紹介されています。18歳未満の均等割は全額軽減され、18歳以上に均等割が追加される仕組みや、特定世帯・特定継続世帯の軽減について質疑がありました。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-58",
+      "level": "detailed",
+      "summary": "令和8年度後期高齢者医療特別会計補正予算（第1号）で、6月16日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。補正の具体的な金額や内容は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-59",
+      "level": "detailed",
+      "summary": "令和8年度介護保険特別会計補正予算（第1号）で、6月16日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。補正の具体的な金額や内容は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-60",
+      "level": "detailed",
+      "summary": "令和8年度上水道事業会計補正予算（第1号）で、6月16日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。補正の具体的な金額や内容は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-03-gian-61",
+      "level": "detailed",
+      "summary": "令和8年度下水道事業会計補正予算（第1号）で、6月16日に原案可決されました。",
+      "body": "令和8年第3回定例会に6月12日に提出され、6月16日に原案可決と決定しました。補正の具体的な金額や内容は、公式の審議結果ページと議会だよりNo.185の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。6月定例会（6月12日〜16日）では一般議案6件と補正予算7件が審議され、いずれも原案どおり可決されました。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会を設置して付託され、報告6件もありました（議会だよりNo.185）。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_185.pdf"
+    },
+    {
+      "bill_id": "r8-04-gian-62",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき契約の締結で、7月21日の臨時会で原案可決されました。万石浦漁港大沢地区西護岸等整備工事の契約です。",
+      "body": "令和8年第4回臨時会は7月21日に開かれ、この契約締結の議案1件が原案どおり可決されました。議会だよりNo.186によると、万石浦漁港大沢地区西護岸等整備工事の契約で、早期完成が期待されています。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-63",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき財産の取得で、9月4日に原案可決されました。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。議会だよりNo.186では、9月の財産取得としてまちなか交流館に設置するグランドピアノ一式と、女川小・中学校の教職員使用パソコン等が取得対象として紹介されています。どの議案番号がどの品目かは、審議結果ページの件名だけでは区別できないため、ここでは番号と品目を結び付けて断定しません。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-64",
+      "level": "detailed",
+      "summary": "議会の議決に付すべき財産の取得で、9月4日に原案可決されました。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。議会だよりNo.186では、9月の財産取得としてまちなか交流館に設置するグランドピアノ一式と、女川小・中学校の教職員使用パソコン等が取得対象として紹介されています。どの議案番号がどの品目かは、審議結果ページの件名だけでは区別できないため、ここでは番号と品目を結び付けて断定しません。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-65",
+      "level": "detailed",
+      "summary": "女川町立認定こども園を設置する条例で、9月4日に原案可決されました。令和9年4月に「さざなみこども園」が開園します。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。議会だよりNo.186によると、令和9年4月に「さざなみこども園」が開園し、第四保育所は令和9年3月に閉園を迎えます。議会では設置条例や運営、認定区分、教育・保育の内容などについて審議されました。1号認定（3〜5歳、教育時間）と2号・3号認定（保育時間）の違いや、1号認定でも預かり保育を利用できることが紹介されています。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-66",
+      "level": "detailed",
+      "summary": "女川町職員の特殊勤務手当支給条例の一部改正で、9月4日に原案可決されました。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。改正の具体的な内容は、公式の審議結果ページと議会だよりNo.186の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-67",
+      "level": "detailed",
+      "summary": "石巻市との定住自立圏形成協定の一部を変更する協定の締結で、9月4日に原案可決されました。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。石巻市との定住自立圏形成協定の一部を変更する協定を締結するものです。変更の具体的な内容は、公式の審議結果ページと議会だよりNo.186の要旨では確認できません。推測で補わず、会議録が公開された時点で確認します。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-05-gian-68",
+      "level": "detailed",
+      "summary": "令和8年度一般会計補正予算（第2号）で、9月4日に原案可決されました。サンマ船等奨励金3000万円などが紹介されています。",
+      "body": "令和8年第5回定例会に9月3日に提出され、9月4日に原案可決と決定しました。議会だよりNo.186の補正予算の質疑では、サンマ船等奨励金3000万円について、水揚量に対しキロ5円を積み上げる仕組みで、漁船誘致と入港増加、関連事業での雇用増加などの波及効果が期待されると説明されています。ほかに、浦宿地区の看板設置場所、支障物件等移転補償費、燃料価格高騰対策運送事業者支援金、松くい虫立木駆除、温浴施設の施設補修工事費などが質疑の対象になりました。9月定例会（9月3日〜10日）では一般議案、補正予算、決算認定、人事案件、請願が審議されました。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-03-houkoku-2",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町税条例の一部を改正する条例）」です。2026年6月15日に承認となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町税条例の一部を改正する条例）」です。2026年6月15日に承認となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
+    },
+    {
+      "bill_id": "r8-03-houkoku-3",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町子ども・子育て支援法に基づく放課後児童健全育成事業の設備及び運営に関する基準を定める条例及び女川町国民健康保険税条例の一部を改正する条例）」です。2026年6月15日に承認となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町子ども・子育て支援法に基づく放課後児童健全育成事業の設備及び運営に関する基準を定める条例及び女川町国民健康保険税条例の一部を改正する条例）」です。2026年6月15日に承認となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
+    },
+    {
+      "bill_id": "r8-03-houkoku-4",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」です。2026年6月15日に承認となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「専決処分の承認を求めることについて（女川町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」です。2026年6月15日に承認となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
+    },
+    {
+      "bill_id": "r8-03-houkoku-5",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「繰越明許費繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「繰越明許費繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
+    },
+    {
+      "bill_id": "r8-03-houkoku-6",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「事故繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「事故繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
+    },
+    {
+      "bill_id": "r8-03-houkoku-7",
+      "level": "normal",
+      "summary": "令和8年第3回定例会（6月定例会）で扱われた「予算の繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。会議録で確認できます。",
+      "body": "令和8年第3回定例会（6月定例会）で扱われた「予算の繰越しの報告について」です。2026年6月15日に議決なし（報告のみ）となりました。詳しい経過は公式の会議録で確認できます。",
+      "source_url": "https://www.town.onagawa.miyagi.dbsr.jp/"
     }
   ],
   "general_questions": [
@@ -1161,7 +1409,7 @@
         "学校出入口周辺の安全対策について",
         "道路環境の維持管理と安全対策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "学校駐車場については、一目で進行方向が分かる表示等の設置や、校門付近へのミラー設置等の対策を関係課と相談して進め、坂道やカーブへの減速帯などスピードを出せない工夫を引き続き研究・検討すると答弁しました。車道線については、町道は建設課、県管理道路は県、交通規制に付随する路面標示は警察へ連絡する体制で、区画線の引き直しは予算化を含めて検討していると答弁しました。",
       "notice_only": false,
       "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 2
@@ -1200,7 +1448,7 @@
         "総合運動場等指定管理の運営を問う",
         "総合運動公園芝生広場の元祖鯉のぼりは"
       ],
-      "answer_summary": null,
+      "answer_summary": "地域おこし協力隊は令和5年度採用5人、令和6年度10人、令和7年度7人、令和8年度6人の計28人が活動中で、任期延長の特例希望者は1人と答弁しました。まだ任期を終えた隊員はいませんが、7月に任期を終える2人はすでに町内で事業を始めて定住しているとのことです。総合運動場等指定管理については、定期的な打ち合わせ、事務室職員の増員、夜間勤務のシフト見直し、物置状態の会議室の改善を指定管理者に要請・指示したと答弁しました。元祖こいのぼりは掲揚場所を変えて実施したと答弁しました。",
       "notice_only": false,
       "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 5
@@ -1304,7 +1552,7 @@
         "地域おこし協力隊の今後は",
         "女川港の釣り客の安全対策は"
       ],
-      "answer_summary": null,
+      "answer_summary": "地域おこし協力隊については、受入れ後に毎月定期的な面談を実施し、健康状態の確認や日常的なサポートを行いながら、退任後の定住に向けて起業・就職などに関する支援を行っていると答弁しました。任期後も隊員が地域で継続的に活動することにつながっているかを重視し、制度運用を検討するとのことです。女川港の釣り客安全対策については、宮城県管理の女川漁港について県に聞き取りした結果、浮環やはしごの設置等を検討しているとのことですが現状では設置予定はなく、引き続き安全管理について働きかけていくと答弁しました。",
       "notice_only": false,
       "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 5

@@ -12,5 +12,5 @@ export const HERO_IMAGE_PATH = "/images/hero-onagawa.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
   "女川湾と漁港、山に囲まれた港町を望む女川らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-19";
-export const NEXT_UPDATE = "2026-12-26";
+export const LAST_UPDATED = "2026-12-26";
+export const NEXT_UPDATE = "2027-01-02";
